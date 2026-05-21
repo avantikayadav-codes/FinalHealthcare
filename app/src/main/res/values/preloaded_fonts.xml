@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="preloaded_fonts" translatable="false">
+        <item>@font/abril_fatface</item>
+        <item>@font/aclonica</item>
+        <item>@font/acme</item>
+        <item>@font/actor</item>
+        <item>@font/agbalumo</item>
+        <item>@font/agdasima</item>
+        <item>@font/akaya_kanadaka</item>
+        <item>@font/aladin</item>
+        <item>@font/alkalami</item>
+        <item>@font/allerta</item>
+        <item>@font/alumni_sans_pinstripe</item>
+        <item>@font/angkor</item>
+        <item>@font/anton</item>
+        <item>@font/atkinson_hyperlegible</item>
+        <item>@font/bowlby_one</item>
+        <item>@font/carter_one</item>
+    </array>
+</resources>
